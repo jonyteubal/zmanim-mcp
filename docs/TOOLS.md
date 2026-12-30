@@ -232,7 +232,7 @@ per-user limit, since there are no users or accounts.
   the IP address. No other service is contacted: city names are matched
   against a list built into the server.
 - No credentials, payment data, or personal accounts are involved.
-- Privacy notice: <https://kavana.jonyy.com/privacy/#mcp>
+- Privacy notice: <https://tukavana.com/privacy/#mcp>
 
 ## Text sources
 

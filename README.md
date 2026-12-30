@@ -3,7 +3,7 @@
 A Model Context Protocol (MCP) server that gives AI assistants calculated
 zmanim, Shabbat times and Hebrew calendar data, plus the text of the siddur,
 Tehillim, and the blessings for foods. It uses the same solar and
-zmanim calculations as the [Kavaná](https://kavana.jonyy.com/) siddur app.
+zmanim calculations as the [Kavaná](https://tukavana.com/) siddur app.
 There is no AI in the server: every answer is deterministic math.
 
 ## Public endpoint
@@ -11,7 +11,7 @@ There is no AI in the server: every answer is deterministic math.
     https://zmanim.kavana-ai.workers.dev/mcp
 
 No account or API key. Setup steps for Claude, ChatGPT, Claude Code, Cursor
-and GitHub Copilot are at <https://kavana.jonyy.com/mcp/>. The short version
+and GitHub Copilot are at <https://tukavana.com/mcp/>. The short version
 for Claude Code:
 
     claude mcp add --transport http zmanim https://zmanim.kavana-ai.workers.dev/mcp
@@ -75,7 +75,7 @@ cities (`data/cities.txt`), so the server contacts no outside service.
 - Sea-level horizon unless an elevation is given. Terrain is not modeled
 
 Every response states the method used. The equations are documented at
-<https://kavana.jonyy.com/calculations/>.
+<https://tukavana.com/calculations/>.
 
 ## Run it yourself
 
